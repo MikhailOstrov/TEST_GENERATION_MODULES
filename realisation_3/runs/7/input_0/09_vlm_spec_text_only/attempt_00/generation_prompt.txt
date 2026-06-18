@@ -1,0 +1,58 @@
+Edit Image 1, the mirrored full-frame product photo.
+
+Image 1 is the only editable canvas. All reference images are evidence for the
+latch geometry only. Do not copy their crop, pose, handle arrangement, white
+background, or full composition.
+
+The output must remain the same full photograph as Image 1: same aspect ratio,
+same crop, same object position, same background, same handles, same screws,
+same holes, same faceplate, same engraving, same lock body, same lighting. The
+only intended change is the latch tongue side/orientation.
+
+Target latch blueprint:
+**Target Latch Geometry Specification**
+
+**Root Attachment and Protrusion Direction:**
+*   The latch root attaches at the vertical faceplate slot on the left.
+*   The latch tongue protrudes horizontally outward to the right in image coordinates.
+
+**Target Visible Side / Orientation:**
+*   To physically correct the un-mirroring assumption, the latch must be rotated so the smooth, mostly flat primary face is aimed directly toward the camera.
+*   The strike ramp/bevel orientation is on the correct physical opposite-side (sloping away from the viewer towards the rear).
+
+**Geometry & Shape Features:**
+*   **Design Family:** Must clearly read as a thin sheet-metal spring-latch family common to this hardware type.
+*   **Main Face:** A smooth satin-silver main face aimed toward the camera, lacking the deep incorrect concavity or backwards slope.
+*   **Root Cutouts:** Must include precise crescent-like root cutouts/notches at the upper and lower root (where the metal intersects the faceplate slot).
+*   **Edges & Thickness:** The rightmost free edge should display a blunt, clean vertical line with rounded outer edges and subtle thickness indicative of sheet metal.
+*   **Top/Bottom Contours:** The upper and lower bounds should feature a curved or sloped transition into the faceplate slot, representing the folded geometry of the latch rounding away toward the back.
+
+**Material, Texture, and Lighting:**
+*   **Material:** Authentic satin-silver brushed-metal texture.
+*   **Lighting:** Render with realistic brushed-metal highlights catching along the topmost curved edge.
+*   **Shadows:** Include a small, precise contact shadow and ambient occlusion deep inside the faceplate cutouts to seat the part naturally.
+
+**Preservation Requirements:**
+*   Strictly preserve the original latch's absolute scale, outward resting extension length, and precise alignment within the bounds of the existing rectangular faceplate hole. Keep the existing lighting direction consistent.
+
+**Negative Constraints:**
+*   Do not render generic, solid geometry.
+*   Absolutely avoid wording or shapes that turn the part into a plain rectangular slab, cuboid, thick solid block, or a square-edged deadbolt. The geometry must retain the lightweight, hollow, folded-metal character of a spring latch.
+
+Generation constraints:
+- keep the latch root attached to the same faceplate slot;
+- keep scale, perspective, and protrusion direction consistent with Image 1;
+- use the same product's material and lighting;
+- do not redesign handles, rosettes, screws, faceplate, holes, background, crop,
+  engraving, lock body, or global camera angle;
+- do not copy or rotate wrong latch pixels;
+- do not generate a generic rectangular deadbolt, cuboid, slab, box, or thick
+  plate;
+- preserve spring-latch character: shaped root cutouts, rounded edges, subtle
+  thickness, and curved/sloped root transition;
+- if unsure, preserve Image 1 more strongly and make a smaller latch-only edit.
+
+No external visual references are provided. Use the prompt precisely.
+
+
+Return one edited full-frame product image only.

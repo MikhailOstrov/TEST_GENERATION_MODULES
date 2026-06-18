@@ -1,0 +1,39 @@
+{
+  "attempt": 2,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_02\\candidate_00.png",
+  "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_02\\candidate_latch_crop.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_02\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_02\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 60.649775193222354,
+    "mean_abs_diff_g": 61.80027729265755,
+    "mean_abs_diff_b": 64.33540451285671,
+    "changed_channel_ratio": 0.998908866552715
+  },
+  "text": "",
+  "image_source_count": 2,
+  "validation": {
+    "passed": false,
+    "global_composition_ok": false,
+    "latch_location_ok": false,
+    "latch_family_ok": false,
+    "latch_geometry_ok": false,
+    "latch_orientation_ok": false,
+    "material_lighting_ok": false,
+    "scores": {
+      "global_composition": 0,
+      "latch_geometry": 0,
+      "latch_orientation": 0,
+      "material_lighting": 0
+    },
+    "blocking_issues": [
+      "The generated image replaced the entire product rather than just editing the latch.",
+      "The mortise lock body, handles, faceplate, and background have all been hallucinated completely differently from the target reference.",
+      "The generated latch does not match the requested thin spring-latch tongue with precise upper and lower crescent cutouts."
+    ],
+    "positive_notes": [
+      "None"
+    ],
+    "repair_prompt": "Strictly preserve the original product, including the mortise lock body, levers, faceplate, screws, and background. ONLY edit the isolated latch tongue. Change it to a thin, satin-silver spring-latch with a smooth main face and crescent-like semi-circular cutouts at the upper and lower root where it meets the slot."
+  }
+}

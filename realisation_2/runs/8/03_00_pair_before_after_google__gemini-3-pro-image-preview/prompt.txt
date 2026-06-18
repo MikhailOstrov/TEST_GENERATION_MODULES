@@ -1,0 +1,17 @@
+You are editing Image 1, a horizontally mirrored product photo of a metal door lock mechanism.
+
+Images 2 and 3 are an exact before/after example of this task:
+- Image 2: original input_0 before correction;
+- Image 3: correct output_0 after Gemini-style correction.
+
+Learn the visual transformation from Image 2 to Image 3, then apply that same transformation to Image 1.
+
+The transformation is not a full product redesign. It is specifically the latch tongue correction after mirroring:
+- preserve Image 1 composition, crop, background, handles, rosettes, faceplate, screws, holes, engraving, and metal finish;
+- change only the latch tongue so its visible side/orientation matches the physically correct output_0 result;
+- keep the same thin spring-latch family as the example;
+- preserve the shaped root with upper/lower curved notches where it exits the faceplate;
+- keep rounded edges and satin metal shading;
+- avoid a thick rectangular deadbolt, a plain cuboid, or a pasted rectangular plate.
+
+Return one edited full-frame product image only.

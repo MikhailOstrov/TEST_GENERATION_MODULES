@@ -1,0 +1,26 @@
+{
+  "passed": false,
+  "global_composition_ok": true,
+  "latch_location_ok": true,
+  "latch_family_ok": false,
+  "latch_geometry_ok": false,
+  "latch_orientation_ok": false,
+  "material_lighting_ok": true,
+  "scores": {
+    "global_composition": 5,
+    "latch_geometry": 1,
+    "latch_orientation": 1,
+    "material_lighting": 4
+  },
+  "blocking_issues": [
+    "The latch is rendered as a thick, solid cuboid/slab, violating the negative constraint to avoid generic solid geometry.",
+    "Missing the top and bottom crescent-like root cutouts that characterize the sheet-metal spring latch.",
+    "Fails to show the correct thin sheet-metal geometry."
+  ],
+  "positive_notes": [
+    "Retained original lighting, scale, and background.",
+    "The rest of the mortise lock geometry was well-preserved.",
+    "The brushed metal material texture is fairly accurate."
+  ],
+  "repair_prompt": "Re-render the latch strictly avoiding solid cuboid shapes. The latch must be a thin, folded sheet-metal spring latch. Show a smooth flat main face aiming towards the camera. The top and bottom edges connecting to the faceplate slot must have distinct, curved crescent-like root cutouts/notches. Ensure the rightmost edge shows the subtle thickness of sheet metal with a clean vertical line."
+}

@@ -1,0 +1,18 @@
+Edit Image 1 using Images 2 and 3 as the exact before/after example.
+
+Image 2 shows the wrong visible side of the latch before correction.
+Image 3 shows the correct latch after correction.
+
+Apply only that latch-side correction to Image 1.
+
+The corrected latch should read as the same thin spring latch from Image 3:
+- one smooth satin-silver main face aimed toward the camera;
+- a shaped root with two small crescent-like cutouts/notches at the top and bottom where the latch exits the faceplate;
+- soft rounded outer edges and subtle thickness;
+- a believable curved/sloped transition into the slot, not a vertical block wall;
+- the same scale and attachment point as Image 1.
+
+Do not make a thick bolt. Do not make a plain rectangular slab. Do not simplify the root into a straight box.
+Do not change any other part of Image 1.
+
+Return the corrected full product photo.

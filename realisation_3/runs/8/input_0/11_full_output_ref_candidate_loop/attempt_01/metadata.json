@@ -1,0 +1,23 @@
+{
+  "attempt": 1,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_01\\candidate_00.png",
+  "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_01\\candidate_latch_crop.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_01\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\8\\input_0\\11_full_output_ref_candidate_loop\\attempt_01\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 63.75625766386742,
+    "mean_abs_diff_g": 64.70696390086206,
+    "mean_abs_diff_b": 66.71568677541617,
+    "changed_channel_ratio": 0.9988186806381292
+  },
+  "text": "",
+  "image_source_count": 1,
+  "validation": {
+    "passed": false,
+    "blocking_issues": [
+      "Validator did not return parseable JSON."
+    ],
+    "repair_prompt": "",
+    "raw_text": ""
+  }
+}

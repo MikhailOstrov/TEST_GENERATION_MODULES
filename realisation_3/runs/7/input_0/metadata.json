@@ -1,0 +1,272 @@
+{
+  "input": "C:\\Users\\Asus\\Desktop\\new_work\\test_work\\photos\\input_0.png",
+  "input_spec": {
+    "name": "input_0.png",
+    "latch_bbox": [
+      0.816,
+      0.502,
+      0.908,
+      0.642
+    ],
+    "latch_hint": "thin satin-silver spring latch, same family as output_0"
+  },
+  "assets": {
+    "original": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\00_original.png",
+    "preprocessed": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\00_preprocessed_white_bg.png",
+    "mirrored": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\01_mirrored.png",
+    "mirrored_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\02_mirrored_latch_crop.png"
+  },
+  "strategies": [
+    {
+      "strategy": {
+        "name": "03_full_output_ref",
+        "description": "Precision prompt plus full output_0 reference only.",
+        "prompt_kind": "precision_geo",
+        "reference_set": "output_full",
+        "needs_analysis": false,
+        "use_previous_candidate_base": false,
+        "attempts": 1
+      },
+      "target_spec": null,
+      "selected_attempt": 0,
+      "selected_candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\candidate_00.png",
+      "selected_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\candidate_latch_crop.png",
+      "attempts": [
+        {
+          "attempt": 0,
+          "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\candidate_00.png",
+          "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\candidate_latch_crop.png",
+          "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\diff_from_mirror.png",
+          "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\03_full_output_ref\\attempt_00\\debug_sheet.png",
+          "metrics": {
+            "mean_abs_diff_r": 2.7140076917360285,
+            "mean_abs_diff_g": 2.8263925014863256,
+            "mean_abs_diff_b": 2.970616035597503,
+            "changed_channel_ratio": 0.3305553749256837
+          },
+          "text": "There you have it. Let me know if you need anything else!",
+          "image_source_count": 1,
+          "validation": {
+            "passed": false,
+            "global_composition_ok": true,
+            "latch_location_ok": true,
+            "latch_family_ok": false,
+            "latch_geometry_ok": false,
+            "latch_orientation_ok": false,
+            "material_lighting_ok": true,
+            "scores": {
+              "global_composition": 5,
+              "latch_geometry": 1,
+              "latch_orientation": 1,
+              "material_lighting": 4
+            },
+            "blocking_issues": [
+              "The generated latch has a bizarre puzzle-piece geometry instead of the correct spring-latch shape.",
+              "The front-facing edge has incorrect cutouts and curves rather than being a smooth, solid face.",
+              "Fails to match the specific thin, simple crescent-root shape shown in the target reference."
+            ],
+            "positive_notes": [
+              "Material rendering looks generally metallic.",
+              "The rest of the product remained perfectly intact."
+            ],
+            "repair_prompt": "Completely redraw the latch to match the target reference exactly. It must be a thin spring-latch with a completely smooth, solid satin-silver face pointing outward. Only place the crescent-like cutouts at the root where it enters the faceplate slot. Do not add notches, curves, or puzzle-like shapes to the outer-facing edge."
+          }
+        }
+      ]
+    },
+    {
+      "strategy": {
+        "name": "08_precision_candidate_loop",
+        "description": "Start with precision prompt only, then refine the previous candidate using validator feedback.",
+        "prompt_kind": "precision_geo",
+        "reference_set": "none",
+        "needs_analysis": false,
+        "use_previous_candidate_base": true,
+        "attempts": 3
+      },
+      "target_spec": null,
+      "selected_attempt": 0,
+      "selected_candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\candidate_00.png",
+      "selected_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\candidate_latch_crop.png",
+      "attempts": [
+        {
+          "attempt": 0,
+          "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\candidate_00.png",
+          "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\candidate_latch_crop.png",
+          "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\diff_from_mirror.png",
+          "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_00\\debug_sheet.png",
+          "metrics": {
+            "mean_abs_diff_r": 3.7440790818222354,
+            "mean_abs_diff_g": 3.8809847837395957,
+            "mean_abs_diff_b": 4.083936766126635,
+            "changed_channel_ratio": 0.34016540019322233
+          },
+          "text": "There you have it. Let me know if you need anything else!",
+          "image_source_count": 1,
+          "validation": {
+            "passed": false,
+            "global_composition_ok": true,
+            "latch_location_ok": true,
+            "latch_family_ok": false,
+            "latch_geometry_ok": false,
+            "latch_orientation_ok": true,
+            "material_lighting_ok": false,
+            "scores": {
+              "global_composition": 5,
+              "latch_geometry": 1,
+              "latch_orientation": 5,
+              "material_lighting": 3
+            },
+            "blocking_issues": [
+              "The generated latch geometry is comically exaggerated, thick, and resembles a puzzle piece or battle-axe rather than a thin spring-latch.",
+              "The cutouts at the root are far too deep, large, and thick.",
+              "The overall thickness and scale of the latch face completely lack the delicate sheet-metal characteristics of the target."
+            ],
+            "positive_notes": [
+              "The rest of the lockset was perfectly preserved without unintended artifacts.",
+              "The latch is oriented correctly towards the outside of the faceplate."
+            ],
+            "repair_prompt": "Redraw the latch as a delicate, thin sheet-metal spring-latch tongue. Drastically reduce its thickness so it does not look like a huge block. Use subtle, narrow crescent-like root cutouts at the top and bottom, not deep circular bites. Maintain a smooth satin-silver main face and ensure a realistic, narrow sloped transition into the slot."
+          }
+        },
+        {
+          "attempt": 1,
+          "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\candidate_00.png",
+          "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\candidate_latch_crop.png",
+          "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\diff_from_mirror.png",
+          "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\debug_sheet.png",
+          "metrics": {
+            "mean_abs_diff_r": 1.4931292267390013,
+            "mean_abs_diff_g": 1.539093852184899,
+            "mean_abs_diff_b": 1.6893799699019025,
+            "changed_channel_ratio": 0.33227548739100277
+          },
+          "text": "",
+          "image_source_count": 2,
+          "validation": {
+            "passed": false,
+            "global_composition_ok": false,
+            "latch_location_ok": true,
+            "latch_family_ok": false,
+            "latch_geometry_ok": false,
+            "latch_orientation_ok": false,
+            "material_lighting_ok": false,
+            "scores": {
+              "global_composition": 4,
+              "latch_geometry": 1,
+              "latch_orientation": 2,
+              "material_lighting": 3
+            },
+            "blocking_issues": [
+              "The latch has morphed into a thick, rectangular cuboid block, completely losing its thin spring-latch identity.",
+              "The defining crescent-like root cutouts/notches at the top and bottom of the latch are missing.",
+              "The engraving text on the faceplate above the latch was altered."
+            ],
+            "positive_notes": [
+              "The location of the latch matches the target reference.",
+              "The background and generic brushed metal textures are somewhat maintained."
+            ],
+            "repair_prompt": "Do not turn the latch into a thick rectangular block or deadbolt. You must meticulously preserve its thin sheet-metal spring-latch geometry, specifically keeping the crescent-like root cutouts at the top and bottom. Ensure the flat, smooth satin-silver main face aims toward the camera/left, while the curved/sloped side points correctly to the right. Retain the exact faceplate engraving and do not alter text."
+          }
+        },
+        {
+          "attempt": 2,
+          "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\candidate_00.png",
+          "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\candidate_latch_crop.png",
+          "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\diff_from_mirror.png",
+          "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\debug_sheet.png",
+          "metrics": {
+            "mean_abs_diff_r": 2.850890169812723,
+            "mean_abs_diff_g": 2.949749414759215,
+            "mean_abs_diff_b": 3.058989716483353,
+            "changed_channel_ratio": 0.32927264479290524
+          },
+          "text": "",
+          "image_source_count": 1,
+          "validation": {
+            "passed": false,
+            "global_composition_ok": true,
+            "latch_location_ok": true,
+            "latch_family_ok": false,
+            "latch_geometry_ok": false,
+            "latch_orientation_ok": false,
+            "material_lighting_ok": true,
+            "scores": {
+              "global_composition": 4,
+              "latch_geometry": 1,
+              "latch_orientation": 1,
+              "material_lighting": 4
+            },
+            "blocking_issues": [
+              "The generated latch resembles a vertical metallic flange or finger-pull rather than a functional solid spring-latch tongue.",
+              "The engraved text on the faceplate was altered from the baseline."
+            ],
+            "positive_notes": [
+              "The latch is placed in the correct location.",
+              "The metallic texture, shading, and lighting on the new latch match the product fairly well."
+            ],
+            "repair_prompt": "Restore the faceplate engraving to match the baseline exactingly. Regenerate the latch as a standard solid spring-latch tongue, appearing as a small, thick wedge with a sloped/curved transition on one side and a flat vertical face, closely following the target reference geometry. Avoid creating wide vertical flanges or hollow shapes."
+          }
+        }
+      ]
+    },
+    {
+      "strategy": {
+        "name": "09_vlm_spec_text_only",
+        "description": "VLM sees references and writes the geometry, but generator receives only mirrored image plus text.",
+        "prompt_kind": "vlm_spec",
+        "reference_set": "none",
+        "needs_analysis": true,
+        "use_previous_candidate_base": false,
+        "attempts": 1
+      },
+      "target_spec": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\00_analysis\\target_latch_spec.txt",
+      "selected_attempt": 0,
+      "selected_candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_00.png",
+      "selected_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_latch_crop.png",
+      "attempts": [
+        {
+          "attempt": 0,
+          "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_00.png",
+          "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_latch_crop.png",
+          "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\diff_from_mirror.png",
+          "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\debug_sheet.png",
+          "metrics": {
+            "mean_abs_diff_r": 1.3006523576843043,
+            "mean_abs_diff_g": 1.3221413774524375,
+            "mean_abs_diff_b": 1.4541468489892984,
+            "changed_channel_ratio": 0.32955016968886247
+          },
+          "text": "",
+          "image_source_count": 2,
+          "validation": {
+            "passed": false,
+            "global_composition_ok": true,
+            "latch_location_ok": true,
+            "latch_family_ok": false,
+            "latch_geometry_ok": false,
+            "latch_orientation_ok": false,
+            "material_lighting_ok": true,
+            "scores": {
+              "global_composition": 5,
+              "latch_geometry": 1,
+              "latch_orientation": 1,
+              "material_lighting": 4
+            },
+            "blocking_issues": [
+              "The latch is rendered as a thick, solid cuboid/slab, violating the negative constraint to avoid generic solid geometry.",
+              "Missing the top and bottom crescent-like root cutouts that characterize the sheet-metal spring latch.",
+              "Fails to show the correct thin sheet-metal geometry."
+            ],
+            "positive_notes": [
+              "Retained original lighting, scale, and background.",
+              "The rest of the mortise lock geometry was well-preserved.",
+              "The brushed metal material texture is fairly accurate."
+            ],
+            "repair_prompt": "Re-render the latch strictly avoiding solid cuboid shapes. The latch must be a thin, folded sheet-metal spring latch. Show a smooth flat main face aiming towards the camera. The top and bottom edges connecting to the faceplate slot must have distinct, curved crescent-like root cutouts/notches. Ensure the rightmost edge shows the subtle thickness of sheet metal with a clean vertical line."
+          }
+        }
+      ]
+    }
+  ]
+}

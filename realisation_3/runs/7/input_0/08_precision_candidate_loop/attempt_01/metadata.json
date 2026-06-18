@@ -1,0 +1,40 @@
+{
+  "attempt": 1,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\candidate_00.png",
+  "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\candidate_latch_crop.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_01\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 1.4931292267390013,
+    "mean_abs_diff_g": 1.539093852184899,
+    "mean_abs_diff_b": 1.6893799699019025,
+    "changed_channel_ratio": 0.33227548739100277
+  },
+  "text": "",
+  "image_source_count": 2,
+  "validation": {
+    "passed": false,
+    "global_composition_ok": false,
+    "latch_location_ok": true,
+    "latch_family_ok": false,
+    "latch_geometry_ok": false,
+    "latch_orientation_ok": false,
+    "material_lighting_ok": false,
+    "scores": {
+      "global_composition": 4,
+      "latch_geometry": 1,
+      "latch_orientation": 2,
+      "material_lighting": 3
+    },
+    "blocking_issues": [
+      "The latch has morphed into a thick, rectangular cuboid block, completely losing its thin spring-latch identity.",
+      "The defining crescent-like root cutouts/notches at the top and bottom of the latch are missing.",
+      "The engraving text on the faceplate above the latch was altered."
+    ],
+    "positive_notes": [
+      "The location of the latch matches the target reference.",
+      "The background and generic brushed metal textures are somewhat maintained."
+    ],
+    "repair_prompt": "Do not turn the latch into a thick rectangular block or deadbolt. You must meticulously preserve its thin sheet-metal spring-latch geometry, specifically keeping the crescent-like root cutouts at the top and bottom. Ensure the flat, smooth satin-silver main face aims toward the camera/left, while the curved/sloped side points correctly to the right. Retain the exact faceplate engraving and do not alter text."
+  }
+}

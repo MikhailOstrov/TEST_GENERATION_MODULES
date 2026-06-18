@@ -1,0 +1,36 @@
+{
+  "input": "..\\test_work\\photos\\input_1.png",
+  "prompt": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_4\\prompt.md",
+  "model": "google/gemini-2.5-flash-image",
+  "image_size": "1K",
+  "image_aspect_ratio": "none",
+  "seed": 42,
+  "max_side": 1024,
+  "timeout_seconds": 300,
+  "prepare_only": false,
+  "mirror_refs": false,
+  "local_latch_ref": false,
+  "local_latch_bbox": [
+    0.816,
+    0.502,
+    0.908,
+    0.642
+  ],
+  "local_latch_expand": 0.055,
+  "output0_latch_ref": false,
+  "output0_path": "C:\\Users\\Asus\\Desktop\\new_work\\test_work\\photos\\output_0.png",
+  "output0_latch_bbox": [
+    0.74,
+    0.47,
+    0.86,
+    0.66
+  ],
+  "output0_latch_expand": 0.035,
+  "base_image": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_4\\runs\\30\\02_input_mirrored.png",
+  "references": [
+    "C:\\Users\\Asus\\Desktop\\new_work\\realisation_4\\runs\\30\\03_reference_00_original_orientation.png"
+  ],
+  "outputs": [
+    "C:\\Users\\Asus\\Desktop\\new_work\\realisation_4\\runs\\30\\result_00.png"
+  ]
+}

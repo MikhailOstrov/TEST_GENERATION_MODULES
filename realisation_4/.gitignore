@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+runs/**/raw_response.json
+runs/**/*.raw_response.json
+runs/**/response_text.txt
+runs/**/summary.partial.json

@@ -1,0 +1,25 @@
+{
+  "passed": false,
+  "global_composition_ok": true,
+  "latch_location_ok": true,
+  "latch_family_ok": false,
+  "latch_geometry_ok": false,
+  "latch_orientation_ok": true,
+  "material_lighting_ok": false,
+  "scores": {
+    "global_composition": 5,
+    "latch_geometry": 1,
+    "latch_orientation": 5,
+    "material_lighting": 3
+  },
+  "blocking_issues": [
+    "The generated latch geometry is comically exaggerated, thick, and resembles a puzzle piece or battle-axe rather than a thin spring-latch.",
+    "The cutouts at the root are far too deep, large, and thick.",
+    "The overall thickness and scale of the latch face completely lack the delicate sheet-metal characteristics of the target."
+  ],
+  "positive_notes": [
+    "The rest of the lockset was perfectly preserved without unintended artifacts.",
+    "The latch is oriented correctly towards the outside of the faceplate."
+  ],
+  "repair_prompt": "Redraw the latch as a delicate, thin sheet-metal spring-latch tongue. Drastically reduce its thickness so it does not look like a huge block. Use subtle, narrow crescent-like root cutouts at the top and bottom, not deep circular bites. Maintain a smooth satin-silver main face and ensure a realistic, narrow sloped transition into the slot."
+}

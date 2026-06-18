@@ -1,0 +1,58 @@
+{
+  "strategy": {
+    "name": "09_vlm_spec_text_only",
+    "description": "VLM sees references and writes the geometry, but generator receives only mirrored image plus text.",
+    "prompt_kind": "vlm_spec",
+    "reference_set": "none",
+    "needs_analysis": true,
+    "use_previous_candidate_base": false,
+    "attempts": 1
+  },
+  "target_spec": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\00_analysis\\target_latch_spec.txt",
+  "selected_attempt": 0,
+  "selected_candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_00.png",
+  "selected_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_latch_crop.png",
+  "attempts": [
+    {
+      "attempt": 0,
+      "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_00.png",
+      "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\candidate_latch_crop.png",
+      "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\diff_from_mirror.png",
+      "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\09_vlm_spec_text_only\\attempt_00\\debug_sheet.png",
+      "metrics": {
+        "mean_abs_diff_r": 1.3006523576843043,
+        "mean_abs_diff_g": 1.3221413774524375,
+        "mean_abs_diff_b": 1.4541468489892984,
+        "changed_channel_ratio": 0.32955016968886247
+      },
+      "text": "",
+      "image_source_count": 2,
+      "validation": {
+        "passed": false,
+        "global_composition_ok": true,
+        "latch_location_ok": true,
+        "latch_family_ok": false,
+        "latch_geometry_ok": false,
+        "latch_orientation_ok": false,
+        "material_lighting_ok": true,
+        "scores": {
+          "global_composition": 5,
+          "latch_geometry": 1,
+          "latch_orientation": 1,
+          "material_lighting": 4
+        },
+        "blocking_issues": [
+          "The latch is rendered as a thick, solid cuboid/slab, violating the negative constraint to avoid generic solid geometry.",
+          "Missing the top and bottom crescent-like root cutouts that characterize the sheet-metal spring latch.",
+          "Fails to show the correct thin sheet-metal geometry."
+        ],
+        "positive_notes": [
+          "Retained original lighting, scale, and background.",
+          "The rest of the mortise lock geometry was well-preserved.",
+          "The brushed metal material texture is fairly accurate."
+        ],
+        "repair_prompt": "Re-render the latch strictly avoiding solid cuboid shapes. The latch must be a thin, folded sheet-metal spring latch. Show a smooth flat main face aiming towards the camera. The top and bottom edges connecting to the faceplate slot must have distinct, curved crescent-like root cutouts/notches. Ensure the rightmost edge shows the subtle thickness of sheet metal with a clean vertical line."
+      }
+    }
+  ]
+}

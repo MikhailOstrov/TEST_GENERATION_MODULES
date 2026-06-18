@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-06-17T21:05:47.163243+03:00",
+  "purpose": "Direct test: mirrored input + full output_0 reference, without crops, masks, VLM spec, or repair loop.",
+  "model": "google/gemini-3-pro-image-preview",
+  "input": "C:\\Users\\Asus\\Desktop\\new_work\\test_work\\photos\\input_0.png",
+  "reference_input": "C:\\Users\\Asus\\Desktop\\new_work\\test_work\\photos\\input_0.png",
+  "reference_output": "C:\\Users\\Asus\\Desktop\\new_work\\test_work\\photos\\output_0.png",
+  "original": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\00_original.png",
+  "mirrored": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\01_mirrored.png",
+  "full_input_reference": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\02_full_input_reference.png",
+  "full_output_reference": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_full_output_reference.png",
+  "records": [
+    {
+      "variant": "pair_before_after",
+      "model": "google/gemini-3-pro-image-preview",
+      "prompt": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\prompt.txt",
+      "text": "Is this close to what you wanted?",
+      "image_source_count": 1,
+      "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\candidate_00.png",
+      "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\diff_from_mirror.png",
+      "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\debug_sheet.png",
+      "metrics": {
+        "mean_abs_diff_r": 175.06790883249107,
+        "mean_abs_diff_g": 174.06958443259512,
+        "mean_abs_diff_b": 172.7246337600327,
+        "changed_channel_ratio": 0.9979199180043599
+      }
+    },
+    {
+      "variant": "pair_shape_no_flat_word",
+      "model": "google/gemini-3-pro-image-preview",
+      "prompt": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\prompt.txt",
+      "text": "Here you go!",
+      "image_source_count": 1,
+      "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\candidate_00.png",
+      "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\diff_from_mirror.png",
+      "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\debug_sheet.png",
+      "metrics": {
+        "mean_abs_diff_r": 187.65403676798454,
+        "mean_abs_diff_g": 186.6923619110434,
+        "mean_abs_diff_b": 185.72686789350476,
+        "changed_channel_ratio": 0.9974469257827983
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "global_composition_ok": false,
+  "latch_location_ok": false,
+  "latch_family_ok": false,
+  "latch_geometry_ok": false,
+  "latch_orientation_ok": false,
+  "material_lighting_ok": false,
+  "scores": {
+    "global_composition": 0,
+    "latch_geometry": 0,
+    "latch_orientation": 0,
+    "material_lighting": 0
+  },
+  "blocking_issues": [
+    "The generated image replaced the entire product rather than just editing the latch.",
+    "The mortise lock body, handles, faceplate, and background have all been hallucinated completely differently from the target reference.",
+    "The generated latch does not match the requested thin spring-latch tongue with precise upper and lower crescent cutouts."
+  ],
+  "positive_notes": [
+    "None"
+  ],
+  "repair_prompt": "Strictly preserve the original product, including the mortise lock body, levers, faceplate, screws, and background. ONLY edit the isolated latch tongue. Change it to a thin, satin-silver spring-latch with a smooth main face and crescent-like semi-circular cutouts at the upper and lower root where it meets the slot."
+}

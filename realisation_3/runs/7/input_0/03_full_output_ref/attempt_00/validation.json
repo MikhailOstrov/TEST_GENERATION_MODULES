@@ -1,0 +1,25 @@
+{
+  "passed": false,
+  "global_composition_ok": true,
+  "latch_location_ok": true,
+  "latch_family_ok": false,
+  "latch_geometry_ok": false,
+  "latch_orientation_ok": false,
+  "material_lighting_ok": true,
+  "scores": {
+    "global_composition": 5,
+    "latch_geometry": 1,
+    "latch_orientation": 1,
+    "material_lighting": 4
+  },
+  "blocking_issues": [
+    "The generated latch has a bizarre puzzle-piece geometry instead of the correct spring-latch shape.",
+    "The front-facing edge has incorrect cutouts and curves rather than being a smooth, solid face.",
+    "Fails to match the specific thin, simple crescent-root shape shown in the target reference."
+  ],
+  "positive_notes": [
+    "Material rendering looks generally metallic.",
+    "The rest of the product remained perfectly intact."
+  ],
+  "repair_prompt": "Completely redraw the latch to match the target reference exactly. It must be a thin spring-latch with a completely smooth, solid satin-silver face pointing outward. Only place the crescent-like cutouts at the root where it enters the faceplate slot. Do not add notches, curves, or puzzle-like shapes to the outer-facing edge."
+}

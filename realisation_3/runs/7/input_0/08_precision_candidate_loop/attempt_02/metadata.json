@@ -1,0 +1,39 @@
+{
+  "attempt": 2,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\candidate_00.png",
+  "candidate_latch_crop": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\candidate_latch_crop.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_3\\runs\\7\\input_0\\08_precision_candidate_loop\\attempt_02\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 2.850890169812723,
+    "mean_abs_diff_g": 2.949749414759215,
+    "mean_abs_diff_b": 3.058989716483353,
+    "changed_channel_ratio": 0.32927264479290524
+  },
+  "text": "",
+  "image_source_count": 1,
+  "validation": {
+    "passed": false,
+    "global_composition_ok": true,
+    "latch_location_ok": true,
+    "latch_family_ok": false,
+    "latch_geometry_ok": false,
+    "latch_orientation_ok": false,
+    "material_lighting_ok": true,
+    "scores": {
+      "global_composition": 4,
+      "latch_geometry": 1,
+      "latch_orientation": 1,
+      "material_lighting": 4
+    },
+    "blocking_issues": [
+      "The generated latch resembles a vertical metallic flange or finger-pull rather than a functional solid spring-latch tongue.",
+      "The engraved text on the faceplate was altered from the baseline."
+    ],
+    "positive_notes": [
+      "The latch is placed in the correct location.",
+      "The metallic texture, shading, and lighting on the new latch match the product fairly well."
+    ],
+    "repair_prompt": "Restore the faceplate engraving to match the baseline exactingly. Regenerate the latch as a standard solid spring-latch tongue, appearing as a small, thick wedge with a sloped/curved transition on one side and a flat vertical face, closely following the target reference geometry. Avoid creating wide vertical flanges or hollow shapes."
+  }
+}

@@ -1,0 +1,49 @@
+Edit Image 1, the mirrored full-frame product photo.
+
+Image 1 is the only editable canvas. All reference images are evidence for the
+latch geometry only. Do not copy their crop, pose, handle arrangement, white
+background, or full composition.
+
+The output must remain the same full photograph as Image 1: same aspect ratio,
+same crop, same object position, same background, same handles, same screws,
+same holes, same faceplate, same engraving, same lock body, same lighting. The
+only intended change is the latch tongue side/orientation.
+
+Target latch blueprint:
+The desired part is a thin spring-latch tongue, not a deadbolt.
+Use shape language, not generic "flat block" language:
+- smooth satin-silver main face aimed toward the camera;
+- thin sheet-metal spring-latch family;
+- crescent-like root cutouts/notches at the upper and lower root;
+- rounded outer edges and subtle thickness;
+- curved or sloped transition into the faceplate slot;
+- realistic brushed-metal highlights and a small contact shadow.
+Avoid wording that turns it into a plain rectangular slab, cuboid, thick block,
+or square deadbolt.
+
+Generation constraints:
+- keep the latch root attached to the same faceplate slot;
+- keep scale, perspective, and protrusion direction consistent with Image 1;
+- use the same product's material and lighting;
+- do not redesign handles, rosettes, screws, faceplate, holes, background, crop,
+  engraving, lock body, or global camera angle;
+- do not copy or rotate wrong latch pixels;
+- do not generate a generic rectangular deadbolt, cuboid, slab, box, or thick
+  plate;
+- preserve spring-latch character: shaped root cutouts, rounded edges, subtle
+  thickness, and curved/sloped root transition;
+- if unsure, preserve Image 1 more strongly and make a smaller latch-only edit.
+
+No external visual references are provided. Use the prompt precisely.
+
+
+Previous attempt failed. Regenerate from Image 1 and fix exactly these issues:
+- The generated latch geometry is comically exaggerated, thick, and resembles a puzzle piece or battle-axe rather than a thin spring-latch.
+- The cutouts at the root are far too deep, large, and thick.
+- The overall thickness and scale of the latch face completely lack the delicate sheet-metal characteristics of the target.
+Redraw the latch as a delicate, thin sheet-metal spring-latch tongue. Drastically reduce its thickness so it does not look like a huge block. Use subtle, narrow crescent-like root cutouts at the top and bottom, not deep circular bites. Maintain a smooth satin-silver main face and ensure a realistic, narrow sloped transition into the slot.
+
+Do not overcorrect by changing the whole product. Keep all correct parts of
+Image 1 as-is and adjust only the latch nuance described above.
+
+Return one edited full-frame product image only.

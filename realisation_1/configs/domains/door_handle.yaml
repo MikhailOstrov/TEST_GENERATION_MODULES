@@ -1,0 +1,18 @@
+domain: door_handle
+mandatory_region_queries:
+  - door latch tongue
+  - beveled latch face
+  - visible text or logo
+  - directional mechanical protrusion
+
+preserve:
+  - handle shape
+  - rosettes
+  - thumb turn
+  - lock body
+  - face plate
+  - screws
+  - screw holes
+  - visible holes and slots
+  - metal texture and color
+  - product-photo crop and background

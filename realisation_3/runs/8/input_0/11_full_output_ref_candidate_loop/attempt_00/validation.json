@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "global_composition_ok": true,
+  "latch_location_ok": true,
+  "latch_family_ok": false,
+  "latch_geometry_ok": false,
+  "latch_orientation_ok": false,
+  "material_lighting_ok": false,
+  "scores": {
+    "global_composition": 4,
+    "latch_geometry": 1,
+    "latch_orientation": 2,
+    "material_lighting": 3
+  },
+  "blocking_issues": [
+    "The latch has generated with a highly bulbous, semi-circular outer edge, making it resemble a puzzle piece or mushroom rather than a thin spring latch.",
+    "The geometry completely fails to match the structural logic of a door latch, missing the flat outward-facing profile."
+  ],
+  "positive_notes": [
+    "The general product composition, handles, lock body, and background were preserved.",
+    "The root cutouts correctly connect to the faceplate slot."
+  ],
+  "repair_prompt": "Correct the geometry of the latch by maintaining a standard, predominantly flat and vertical outer/front edge facing to the right. Remove the exaggerated semi-circular bulbous shape. Keep the crescent cutouts at the root, but ensure the protruding tongue is a realistic, thin spring-latch with proper functional proportions and smooth satin-silver brushed metal textures."
+}

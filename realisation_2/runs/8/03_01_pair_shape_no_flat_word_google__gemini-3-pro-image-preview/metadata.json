@@ -1,0 +1,16 @@
+{
+  "variant": "pair_shape_no_flat_word",
+  "model": "google/gemini-3-pro-image-preview",
+  "prompt": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\prompt.txt",
+  "text": "Here you go!",
+  "image_source_count": 1,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\candidate_00.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_01_pair_shape_no_flat_word_google__gemini-3-pro-image-preview\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 187.65403676798454,
+    "mean_abs_diff_g": 186.6923619110434,
+    "mean_abs_diff_b": 185.72686789350476,
+    "changed_channel_ratio": 0.9974469257827983
+  }
+}

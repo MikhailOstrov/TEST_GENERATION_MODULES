@@ -1,0 +1,40 @@
+You are a mechanical visual analyst. Do not edit the image.
+
+Images:
+1. current mirrored product image;
+2. current mirrored latch crop;
+3. full input_0 before-reference;
+4. full output_0 after-reference;
+5. output_0 latch crop.
+
+Current input file: input_0.png
+Known latch family hint: thin satin-silver spring latch, same family as output_0
+
+The current product photo has been horizontally mirrored. The latch tongue is in
+the correct location, but the visible side/orientation may be physically wrong
+after mirroring.
+
+Write the target latch geometry for the generation step. You must predict the
+correct physical opposite-side view, not merely describe the current mirrored
+latch.
+
+Important language:
+The desired part is a thin spring-latch tongue, not a deadbolt.
+Use shape language, not generic "flat block" language:
+- smooth satin-silver main face aimed toward the camera;
+- thin sheet-metal spring-latch family;
+- crescent-like root cutouts/notches at the upper and lower root;
+- rounded outer edges and subtle thickness;
+- curved or sloped transition into the faceplate slot;
+- realistic brushed-metal highlights and a small contact shadow.
+Avoid wording that turns it into a plain rectangular slab, cuboid, thick block,
+or square deadbolt.
+
+Return a precise English technical specification with:
+- root attachment and protrusion direction in image coordinates;
+- target visible side/orientation;
+- main face, root cutouts, top/bottom contour, free edge, thickness, bevel or
+  curved transition;
+- material, brushed-metal texture, highlights, shadows, contact occlusion;
+- what must be preserved from the current product;
+- negative constraints that prevent a blocky latch.

@@ -1,0 +1,16 @@
+{
+  "variant": "pair_before_after",
+  "model": "google/gemini-3-pro-image-preview",
+  "prompt": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\prompt.txt",
+  "text": "Is this close to what you wanted?",
+  "image_source_count": 1,
+  "candidate": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\candidate_00.png",
+  "diff": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\diff_from_mirror.png",
+  "debug_sheet": "C:\\Users\\Asus\\Desktop\\new_work\\realisation_2\\runs\\8\\03_00_pair_before_after_google__gemini-3-pro-image-preview\\debug_sheet.png",
+  "metrics": {
+    "mean_abs_diff_r": 175.06790883249107,
+    "mean_abs_diff_g": 174.06958443259512,
+    "mean_abs_diff_b": 172.7246337600327,
+    "changed_channel_ratio": 0.9979199180043599
+  }
+}

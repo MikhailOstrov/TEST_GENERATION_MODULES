@@ -1,0 +1,12 @@
+[project]
+name = "semantic-repair-tool"
+version = "0.1.0"
+description = "Reusable image transform + semantic repair pipeline."
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=10.0.0",
+  "PyYAML>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
